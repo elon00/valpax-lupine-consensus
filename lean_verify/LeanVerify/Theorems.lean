@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms valpax_lupine_consensus_reentrancy_blocked
+#print axioms valpax_lupine_consensus_underpaid_rejected
+#print axioms valpax_lupine_consensus_zero_owner_rejected
+#print axioms valpax_lupine_consensus_mint_preserves_cap
+#print axioms valpax_lupine_consensus_mint_conserves_supply_diff
+end LeanVerify
